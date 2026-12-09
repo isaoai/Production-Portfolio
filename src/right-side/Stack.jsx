@@ -11,7 +11,7 @@ export default function Stack() {
 
     return (
         <>
-            <h1 className="font-bold">[01] stack</h1>
+            <h1 className="font-bold">[01] &nbsp; stack</h1>
             <div className="flex flex-wrap gap-2 mt-2">
                 {randomSkills.map((skill, index) => (
                     <p key={index} className="inline-block border border-gray-400 rounded-md px-3 py-1 text-sm">

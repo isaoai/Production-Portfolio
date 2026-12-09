@@ -15,7 +15,7 @@ export default function About(){
             </div>
 
             <p className="mt-10">Reach me through my personal work email: </p>
-            <p className="font-bold">✉ user@domain.com</p>
+            <p className="font-bold">✉ bertmpngn@gmail.com</p>
             
         </>
     )
