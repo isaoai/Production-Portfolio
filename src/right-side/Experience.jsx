@@ -5,13 +5,13 @@ export default function Experience() {
         <section className="w-full">
 
             {/* Section Header */}
-            <div className="flex items-center justify-between mb-6 mt-6">
+            <div className="flex items-center justify-between mb-3 mt-3">
                 <h1 className="font-bold">
                     [02] &nbsp; experience
                 </h1>
 
                 <a href="/experience" className="text-sm hover:underline">
-                    FULL HISTORY →
+                    VIEW DETAILS →
                 </a>
             </div>
 

@@ -1,6 +1,7 @@
 import About from "./About";
 import Experience from "./right-side/Experience";
 import Stack from "./right-side/Stack";
+import Certification from "./right-side/Certification";
 
 export default function Home() {
   return (
@@ -35,8 +36,7 @@ export default function Home() {
         <div className="w-full max-w-xl flex flex-col gap-4 mt-3">
           <Stack />
           <Experience />
-          <Experience />
-          <Experience />
+          <Certification />
         </div>
       </main>
 
