@@ -1,15 +1,12 @@
-
 import { certificationList } from "../constants/PersonalData";
-import { ExternalLink, Award } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 
 export default function Certification() {
   return (
     <section className="w-full">
       {/* Section Header */}
       <div className="flex items-center justify-between mb-3 mt-3">
-        <h1 className="font-bold">
-          [03] &nbsp; certifications
-        </h1>
+        <h1 className="font-bold">[03] &nbsp; certifications</h1>
       </div>
 
       {/* Certification Cards */}
@@ -37,8 +34,12 @@ export default function Certification() {
             "
           >
             {/* Certification Icon */}
-            <div className="shrink-0 p-2 rounded-md bg-gray-200/60">
-              <img src={cert.certImage} alt={cert.certName} className="w-6 h-6" />
+            <div className="shrink-0 p-2 rounded-md bg-white">
+              <img
+                src={cert.certImage}
+                alt={cert.certName}
+                className="w-6 h-6"
+              />
             </div>
 
             {/* Certification Details */}
@@ -47,13 +48,9 @@ export default function Certification() {
                 {cert.certName}
               </h2>
 
-              <p className="text-xs text-gray-500 mt-1">
-                {cert.certIssuer}
-              </p>
+              <p className="text-xs text-gray-500 mt-1">{cert.certIssuer}</p>
 
-              <p className="text-xs text-gray-400 mt-2">
-                {cert.certDate}
-              </p>
+              <p className="text-xs text-gray-400 mt-2">{cert.certDate}</p>
             </div>
 
             {/* External Link Icon */}

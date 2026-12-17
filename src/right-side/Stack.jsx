@@ -1,26 +1,41 @@
 import { technicalSkills } from "../constants/PersonalData";
 
-export default function Stack() {
+const allSkills = Object.values(technicalSkills).flat();
 
-    const allSkills = Object.values(technicalSkills).flat();
-    console.log(allSkills);
+function pickRandomSkills(skills, count) {
+  return [...skills].sort(() => 0.5 - Math.random()).slice(0, count);
+}
 
-    // Random shuffle and select 8 items
+const randomSkills = pickRandomSkills(allSkills, 8);
 
-    const randomSkills = [...allSkills].sort(() => 0.5 - Math.random()).slice(0, 8);
+export default function Stack({ onMoreClick }) {
+  return (
+    <>
+      <h1 className="font-bold">[01] &nbsp; stacks</h1>
 
-    return (
-        <>
-            <h1 className="font-bold">[01] &nbsp; stacks</h1>
-            <div className="flex flex-wrap gap-2 mt-2">
-                {randomSkills.map((skill, index) => (
-                    <p key={index} className="inline-block border border-gray-400 rounded-md px-3 py-1 text-sm">
-                        {skill}
-                    </p>
-                ))}
+      <div className="flex flex-wrap gap-2 mt-2">
+        {randomSkills.map((skill) => (
+          <p
+            key={skill}
+            className="inline-block border border-gray-400 rounded-md px-3 py-1 text-sm"
+          >
+            {skill}
+          </p>
+        ))}
 
-                <p className="inline-block border border-gray-400 rounded-md px-3 py-1 text-sm">+ More...</p>
-            </div>
-        </>
-    );
+        <button
+          type="button"
+          onClick={onMoreClick}
+          className="
+            inline-block border border-gray-400
+            rounded-md px-3 py-1 text-sm
+            hover:bg-gray-100 hover:text-black
+            transition-colors cursor-pointer
+          "
+        >
+          + More...
+        </button>
+      </div>
+    </>
+  );
 }

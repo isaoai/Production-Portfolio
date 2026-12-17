@@ -1,4 +1,3 @@
-
 import { workExperience } from "../constants/PersonalData";
 
 export default function Experience({ onViewDetails }) {
@@ -6,14 +5,9 @@ export default function Experience({ onViewDetails }) {
     <section className="w-full">
       {/* Section Header */}
       <div className="flex items-center justify-between mb-3 mt-3">
-        <h1 className="font-bold">
-          [02] &nbsp; experience
-        </h1>
+        <h1 className="font-bold">[02] &nbsp; experience</h1>
 
-        <button
-          onClick={onViewDetails}
-          className="text-sm hover:underline"
-        >
+        <button onClick={onViewDetails} className="text-sm hover:underline">
           VIEW DETAILS →
         </button>
       </div>
@@ -39,9 +33,7 @@ export default function Experience({ onViewDetails }) {
             </div>
 
             {/* Right - Company */}
-            <div className="text-sm text-right">
-              {job.jobCompany}
-            </div>
+            <div className="text-sm text-right">{job.jobCompany}</div>
           </div>
         ))}
 
