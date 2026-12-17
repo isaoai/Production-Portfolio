@@ -1,4 +1,5 @@
 import { workExperience } from "../constants/PersonalData";
+import { ExternalLink } from "lucide-react";
 
 export default function Experience({ onViewDetails }) {
   return (
@@ -7,8 +8,15 @@ export default function Experience({ onViewDetails }) {
       <div className="flex items-center justify-between mb-3 mt-3">
         <h1 className="font-bold">[02] &nbsp; experience</h1>
 
-        <button onClick={onViewDetails} className="text-sm hover:underline">
-          VIEW DETAILS →
+        <button
+          onClick={onViewDetails}
+          className="flex items-center gap-2
+            text-xs text-gray-500 dark:text-gray-400
+            hover:text-black dark:hover:text-white
+            transition-colors"
+        >
+          View Details
+          <ExternalLink size={12} className="inline-block" />
         </button>
       </div>
 

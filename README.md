@@ -1,6 +1,5 @@
-## Things to add:
-- Dark theme functionality
-- Projects section
+## PENDING
+
 - Blog section
-- Fonts theme
+- Fonts theme & repolish design
 - Refactor (Clean code; if possible)

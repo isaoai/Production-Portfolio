@@ -1,12 +1,21 @@
-
 import { workExperience } from "../constants/PersonalData";
 import { ArrowLeft } from "lucide-react";
 
 function parseJobDate(dateString) {
   const months = {
-    Jan: 0, Feb: 1, Mar: 2, Apr: 3,
-    May: 4, Jun: 5, Jul: 6, Aug: 7,
-    Sep: 8, Sept: 8, Oct: 9, Nov: 10, Dec: 11,
+    Jan: 0,
+    Feb: 1,
+    Mar: 2,
+    Apr: 3,
+    May: 4,
+    Jun: 5,
+    Jul: 6,
+    Aug: 7,
+    Sep: 8,
+    Sept: 8,
+    Oct: 9,
+    Nov: 10,
+    Dec: 11,
   };
 
   const match = dateString.match(/([A-Za-z]+)\s+(\d{4})/);
@@ -81,7 +90,6 @@ export default function ExperienceDetails({ onBack }) {
 
   return (
     <section className="w-full">
-
       {/* Header */}
       <div className="mb-6">
         <button
@@ -92,9 +100,7 @@ export default function ExperienceDetails({ onBack }) {
           BACK
         </button>
 
-        <h1 className="text-2xl font-bold">
-          Work Experience
-        </h1>
+        <h1 className="text-3xl font-bold">Work Experience</h1>
 
         <p className="text-sm text-gray-500 mt-2">
           My professional journey, roles, and contributions.
@@ -103,53 +109,41 @@ export default function ExperienceDetails({ onBack }) {
 
       {/* Experience */}
       <div className="flex flex-col gap-8">
-
         {experienceGroups.map((group, index) => {
           const allDates = group.jobs.map(getJobDates);
 
           const companyStart = allDates.reduce(
             (earliest, current) =>
               current.start < earliest ? current.start : earliest,
-            allDates[0].start
+            allDates[0].start,
           );
 
           const companyEnd = allDates.reduce(
-            (latest, current) =>
-              current.end > latest ? current.end : latest,
-            allDates[0].end
+            (latest, current) => (current.end > latest ? current.end : latest),
+            allDates[0].end,
           );
 
-          const companyDuration = getDuration(
-            companyStart,
-            companyEnd
-          );
+          const companyDuration = getDuration(companyStart, companyEnd);
 
           const locations = [
             ...new Set(
-              group.jobs.map((job) => job.jobLocation).filter(Boolean)
+              group.jobs.map((job) => job.jobLocation).filter(Boolean),
             ),
           ];
 
           const jobTypes = [
-            ...new Set(
-              group.jobs.map((job) => job.jobType).filter(Boolean)
-            ),
+            ...new Set(group.jobs.map((job) => job.jobType).filter(Boolean)),
           ];
 
           const hasMultipleRoles = group.jobs.length > 1;
 
           return (
             <div key={`${group.company}-${index}`}>
-
               {/* Company Details */}
               <div className="mb-4">
-                <h2 className="text-base font-bold">
-                  {group.company}
-                </h2>
+                <h2 className="text-base font-bold">{group.company}</h2>
 
-                <p className="text-xs text-gray-500 mt-1">
-                  {companyDuration}
-                </p>
+                <p className="text-xs text-gray-500 mt-1">{companyDuration}</p>
 
                 <div className="flex flex-wrap items-center gap-x-1 gap-y-1 mt-1 text-xs text-gray-500">
                   {locations.join(", ")}
@@ -164,7 +158,6 @@ export default function ExperienceDetails({ onBack }) {
 
               {/* Job Roles - Always Indented */}
               <div className="ml-3 flex flex-col">
-
                 {group.jobs.map((job) => {
                   const { start, end } = getJobDates(job);
                   const duration = getDuration(start, end);
@@ -176,7 +169,6 @@ export default function ExperienceDetails({ onBack }) {
                         hasMultipleRoles ? "pb-8 last:pb-0" : ""
                       }`}
                     >
-
                       {/* Timeline - Only for multiple roles */}
                       {hasMultipleRoles && (
                         <>
@@ -188,44 +180,37 @@ export default function ExperienceDetails({ onBack }) {
 
                       {/* Job Details */}
                       <div className="flex-1 min-w-0 -mt-1">
-
-                        <h3 className="text-sm font-bold">
-                          {job.jobTitle}
-                        </h3>
+                        <h3 className="text-sm font-bold">{job.jobTitle}</h3>
 
                         <p className="text-xs text-gray-500 mt-2">
                           {job.jobHireDate}
                           {" · "}
                           {duration}
                         </p>
-                        
+
                         {/* Responsibilities - Bullet Form */}
                         {job.jobResponsibility?.length > 0 && (
-                        <ul className="mt-2 ml-8 list-disc space-y-1">
+                          <ul className="mt-2 ml-8 list-disc space-y-1">
                             {job.jobResponsibility.map(
-                            (responsibility, responsibilityIndex) => (
+                              (responsibility, responsibilityIndex) => (
                                 <li
-                                key={responsibilityIndex}
-                                className="text-xs text-gray-600 leading-relaxed pl-1"
+                                  key={responsibilityIndex}
+                                  className="text-xs text-gray-600 leading-relaxed pl-1"
                                 >
-                                {responsibility}
+                                  {responsibility}
                                 </li>
-                            )
+                              ),
                             )}
-                        </ul>
+                          </ul>
                         )}
-
-
                       </div>
                     </div>
                   );
                 })}
-
               </div>
             </div>
           );
         })}
-
       </div>
     </section>
   );

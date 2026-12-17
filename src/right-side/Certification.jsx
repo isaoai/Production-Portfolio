@@ -6,7 +6,7 @@ export default function Certification() {
     <section className="w-full">
       {/* Section Header */}
       <div className="flex items-center justify-between mb-3 mt-3">
-        <h1 className="font-bold">[03] &nbsp; certifications</h1>
+        <h1 className="font-bold">[04] &nbsp; certifications</h1>
       </div>
 
       {/* Certification Cards */}

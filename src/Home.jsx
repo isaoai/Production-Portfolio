@@ -7,6 +7,7 @@ import ExperienceDetails from "./right-side/ExperienceDetails";
 import Stack from "./right-side/Stack";
 import StackDetails from "./right-side/StackDetails";
 import Certification from "./right-side/Certification";
+import Projects from "./right-side/Projects";
 
 export default function Home() {
   const [activeView, setActiveView] = useState("home");
@@ -97,6 +98,8 @@ export default function Home() {
               <Stack onMoreClick={() => setActiveView("stack")} />
 
               <Experience onViewDetails={() => setActiveView("experience")} />
+
+              <Projects />
 
               <Certification />
             </>
