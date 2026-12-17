@@ -23,7 +23,7 @@ export const workExperience = [
     {
         jobId: 1,
         jobTitle: 'Associate Software Technical Analyst',
-        jobCompany: 'Manulife Data Service Inc.',
+        jobCompany: 'Manulife',
         jobHireDate: 'Sept 2024 - Present',
         jobLocation: 'Quezon City, Philippines',
         jobType: 'Hybrid',
@@ -40,10 +40,11 @@ export const workExperience = [
         ]
     },
 
+
     {
         jobId: 2,
         jobTitle: 'Cloud Engineer Intern',
-        jobCompany: 'Computrade Technology Philippines Inc.',
+        jobCompany: 'Computrade Technology Philippines, Inc.',
         jobHireDate: 'Feb 2024 - May 2026',
         jobLocation: 'Makati City, Philippines',
         jobType: 'Hybrid',
@@ -71,7 +72,7 @@ export const certificationList = [
         certId: 1,
         certName: 'AWS Certified Solutions Architect – Associate',
         certIssuer: 'Amazon Web Services (AWS)',
-        certDate: 'Issued May 2024',
+        certDate: 'Issued Apr 2024',
         certLink: 'https://www.credly.com/badges/14cc3cf2-c82a-47bb-8001-798d39c5cea8',
         certImage: 'https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-avatar/avatars/aws.webp'
     },
@@ -79,7 +80,7 @@ export const certificationList = [
         certId: 2,
         certName: 'Microsoft AZ-900: Microsoft Azure Fundamentals',
         certIssuer: 'Microsoft',
-        certDate: 'Issued Dec 2023',
+        certDate: 'Issued Dec 2025',
         certLink: 'https://learn.microsoft.com/en-us/users/albertpangan-6180/credentials/e5b0778d4a6fe9ef?ref=https%3A%2F%2Fwww.linkedin.com%2F',
         certImage: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Microsoft_icon.svg/960px-Microsoft_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20220610071042'
     },
